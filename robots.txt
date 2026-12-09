@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://logiclabsgames.github.io/sitemap.xml

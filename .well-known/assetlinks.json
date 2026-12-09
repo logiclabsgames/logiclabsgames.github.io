@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.damianlorca.logiclabs",
+      "sha256_cert_fingerprints": [
+        "17:5F:86:2A:81:BE:25:4E:C6:C9:59:56:F0:7C:6E:E7:8C:8A:55:99:70:EB:AE:13:35:6A:FE:82:19:13:11:B8",
+        "DD:F4:F4:44:95:D3:14:8E:DB:DE:66:3C:CC:C7:F9:54:E4:31:17:3C:DC:44:40:98:99:D2:86:F6:47:C0:B2:56",
+        "C2:4D:7F:96:D1:D3:66:70:4B:B9:7D:3E:C7:30:D8:6B:42:9E:B6:A0:D4:2C:ED:04:93:93:93:1C:4B:69:71:DD",
+        "9D:B4:32:F9:C8:3F:02:69:55:A6:70:FE:EA:7B:92:0E:1E:35:81:FB:A2:7B:0B:67:30:91:06:88:19:4B:D1:3B"
+      ]
+    }
+  }
+]

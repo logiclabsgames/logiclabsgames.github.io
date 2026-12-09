@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Te han invitado a Logic Labs</title>
+<meta name="description" content="Tres retos de lógica nuevos cada día: Sudoku, Blob-Tik y Stars. Juega gratis y compite con tus amigos.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Logic Labs · ¡Juega conmigo! · Play with me!">
+<meta property="og:description" content="Sudoku, Blob-Tik y Stars: 3 retos de lógica nuevos cada día · 3 new logic puzzles every day. Gratis · Free.">
+<meta property="og:image" content="https://logiclabsgames.github.io/ll/og.png">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2028%2028'%3E%3Cpath%20d='M10%203h8M11%203v7L4.5%2022a2.5%202.5%200%200%200%202.2%203.7h14.6a2.5%202.5%200%200%200%202.2-3.7L17%2010V3'%20fill='%23fff'%20stroke='%2314182B'%20stroke-width='2'/%3E%3Cpath%20d='M7.2%2018h13.6l2.4%204.5a1.4%201.4%200%200%201-1.2%202H6a1.4%201.4%200%200%201-1.2-2Z'%20fill='%234DA3FF'/%3E%3C/svg%3E">
+<style>
+header,main,footer{max-width:600px}
+footer{padding-bottom:40px;color:var(--gris);font-size:14px}
+.inv{background:#fff;border:2px solid var(--ink);border-radius:20px;box-shadow:0 6px 0 var(--ink);padding:24px 22px;margin:8px 0 22px}
+.inv h1{font-size:clamp(30px,8vw,44px);margin:0 0 10px}
+.inv .lead{font-size:18px;margin:0 0 16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.mini img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#fff;border:2px solid var(--ink);border-radius:12px;border-bottom-width:6px}
+.mini img:nth-child(1){border-bottom-color:var(--su)}.mini img:nth-child(2){border-bottom-color:var(--bt)}.mini img:nth-child(3){border-bottom-color:var(--st)}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;gap:10px;width:100%;min-height:56px;padding:10px 16px;border-radius:14px;border:2px solid var(--ink);font-family:inherit;font-weight:800;font-size:18px;line-height:1.2;text-decoration:none;cursor:pointer;margin-top:12px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.play{background:var(--verde);color:#fff;box-shadow:0 4px 0 var(--ink)}
+.btn.abrir{background:#fff;color:var(--ink);box-shadow:0 3px 0 var(--ink)}
+.btn:active{transform:translateY(2px)}
+.cod{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;margin-top:18px;padding:12px 16px;border-radius:14px;background:var(--bg);border:2px dashed #B8C0CE}
+.cod span{grid-column:1;font-size:13px;font-weight:700;color:var(--gris)}
+.cod b{grid-column:1;font-size:26px;letter-spacing:.05em;line-height:1.1}
+.cod button{grid-column:2;grid-row:1/3;font-family:inherit;font-weight:700;font-size:15px;padding:10px 16px;border-radius:10px;border:2px solid var(--ink);background:#fff;cursor:pointer;box-shadow:0 2px 0 var(--ink)}
+.paso{font-size:15px;color:var(--gris);margin:12px 0 0}
+.ios{display:none;font-size:15px;color:var(--gris);margin-top:14px}
+@media (max-width:420px){.btn{font-size:17px}}
+.insignia{display:block;text-align:center;margin:14px 0 4px;line-height:0}
+.insignia img{height:64px;width:auto}
+</style>
+</head>
+<body>
+<header><a href="../"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M10 3h8M11 3v7L4.5 22a2.5 2.5 0 0 0 2.2 3.7h14.6a2.5 2.5 0 0 0 2.2-3.7L17 10V3" fill="#fff" stroke="#14182B" stroke-width="2" stroke-linejoin="round"/><path d="M7.2 18h13.6l2.4 4.5a1.4 1.4 0 0 1-1.2 2H6a1.4 1.4 0 0 1-1.2-2Z" fill="#4DA3FF"/></svg> Logic Labs</a></header>
+<main>
+<section class="inv">
+<h1 id="tit">Te han invitado a Logic Labs</h1>
+<p class="lead" id="lead">Tres retos de lógica nuevos cada día: Sudoku, Blob-Tik y Stars. Gratis.</p>
+<div class="mini" aria-hidden="true"><img src="../img/mini-sudoku-es.webp" width="360" height="360" alt=""><img src="../img/mini-bt3d.webp" width="360" height="360" alt=""><img src="../img/mini-stars.webp" width="360" height="360" alt=""></div>
+<a class="insignia" id="playa" href="https://play.google.com/store/apps/details?id=io.github.damianlorca.logiclabs"><img id="badge" src="../img/google-play-es.svg" alt="Descargar en Google Play" height="64"></a>
+<a class="btn abrir" id="abrir" href="#" hidden>Ya la tengo: abrir la app</a>
+<div class="cod" id="codbox" hidden><span id="codl">Código de amigo</span><b id="cod" translate="no"></b><button type="button" id="copiar">Copiar</button></div>
+<p class="paso" id="paso" hidden>Si instalas la app desde este enlace, al abrirla te preguntará si quieres seguir a quien te invitó. Si no, escribe el código en Perfil → Amigos → Seguir.</p>
+<p class="ios" id="ios">De momento Logic Labs solo está disponible para Android.</p>
+</section>
+</main>
+<footer><p>Logic Labs · <a href="../privacidad.html" id="priv">Privacidad</a></p><p class="legal-g" id="legalg">Google Play, el logotipo de Google Play y Android son marcas de Google LLC.</p></footer>
+<script>
+(function(){
+ var PKG='io.github.damianlorca.logiclabs',PLAY='https://play.google.com/store/apps/details?id='+PKG;
+ var q=new URLSearchParams(location.search),c=(q.get('c')||'').trim().toUpperCase();
+ if(!/^LL-[A-Z0-9]{5}$/.test(c))c='';
+ var en=!/^es\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'es');
+ var L=en?{tit:'You\'ve been invited to Logic Labs',lead:'Three new logic puzzles every day: Sudoku, Blob-Tik and Stars. Free.',play:'Install free on Google Play',abrir:'I already have it: open the app',codl:'Friend code',copiar:'Copy',copiado:'Copied',paso:'If you install the app from this link, it will ask you to follow whoever invited you when you open it. Otherwise, type the code in Profile → Friends → Follow.',ios:'Logic Labs is only available for Android for now.',priv:'Privacy',legalg:'Google Play, the Google Play logo and Android are trademarks of Google LLC.',title:'You\'ve been invited to Logic Labs'}
+  :{tit:'Te han invitado a Logic Labs',lead:'Tres retos de lógica nuevos cada día: Sudoku, Blob-Tik y Stars. Gratis.',play:'Instalar gratis en Google Play',abrir:'Ya la tengo: abrir la app',codl:'Código de amigo',copiar:'Copiar',copiado:'Copiado',paso:'Si instalas la app desde este enlace, al abrirla te preguntará si quieres seguir a quien te invitó. Si no, escribe el código en Perfil → Amigos → Seguir.',ios:'De momento Logic Labs solo está disponible para Android.',priv:'Privacidad',legalg:'Google Play, el logotipo de Google Play y Android son marcas de Google LLC.',title:'Te han invitado a Logic Labs'};
+ if(en)document.documentElement.lang='en';
+ var $=function(id){return document.getElementById(id)};
+ ['tit','lead','abrir','codl','copiar','paso','ios','priv','legalg'].forEach(function(k){$(k).textContent=L[k]});document.title=L.title;
+ if(en){$('priv').href='../en/privacy.html';document.querySelector('header a').href='../en/';var su=document.querySelector('.mini img');if(su)su.src='../img/mini-sudoku-en.webp';$('badge').src='../img/google-play-en.svg';$('badge').alt='Get it on Google Play'}
+ var ref=c?'ll_c='+c:'';
+ $('playa').href=PLAY+(ref?'&referrer='+encodeURIComponent(ref):'');
+ var android=/android/i.test(navigator.userAgent),ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ if(c){$('cod').textContent=c;$('codbox').hidden=false;$('paso').hidden=false;
+  if(android){$('abrir').hidden=false;$('abrir').href='intent://logiclabsgames.github.io/ll/?c='+c+'#Intent;scheme=https;package='+PKG+';S.browser_fallback_url='+encodeURIComponent($('playa').href)+';end'}}
+ if(ios)$('ios').style.display='block';
+ $('copiar').onclick=function(){var b=this;var ok=function(){b.textContent=L.copiado;setTimeout(function(){b.textContent=L.copiar},1500)};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(ok,ok);else{var t=document.createElement('textarea');t.value=c;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove();ok()}};
+})();
+</script>
+</body>
+</html>
