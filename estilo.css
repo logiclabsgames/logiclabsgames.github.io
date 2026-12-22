@@ -139,6 +139,10 @@ th{font-size:13px;text-transform:none;color:var(--gris);border-top:0}
 .lib-compra{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;border-radius:14px;background:var(--o);color:#14182B;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.45);transition:transform .08s,box-shadow .08s}
 .lib-compra:hover{background:#E3C482}
 .lib-compra:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.45)}
+.lib-muestra{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 20px;margin:12px 0 0;border-radius:14px;border:2px solid var(--o);color:#FAF5E8;font-weight:700;font-size:16px;text-decoration:none}
+.lib-compra{margin-right:12px}
+.lib-muestra:hover{background:rgba(250,245,232,.12)}
+.lib-mas+.lib-mas{margin-top:6px}
 .lib-mas{font-size:14px;margin:14px 0 0;color:#E9E2CF}
 .lib-mas a{color:#FAF5E8}
 .lib-dentro{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;margin-top:28px;padding:4px 32px 14px;scroll-padding:0 32px;scrollbar-color:var(--o) transparent;scrollbar-width:thin}
@@ -164,7 +168,9 @@ th{font-size:13px;text-transform:none;color:var(--gris);border-top:0}
 @media (max-width:560px){
  nav .leg:not([aria-current]){display:none}
  nav:not(:has(.leg[aria-current])){width:auto;margin-left:auto}
- .lib-compra{width:100%}
+ .lib-compra,.lib-muestra{width:100%;margin-right:0}
  .papel{grid-template-columns:1fr auto;gap:16px;padding:18px}
  .papel-t{gap:0}.papel-t img{width:84px}.papel-t img+img{margin-left:-34px;margin-top:22px}
 }
+.lib-mas a{display:inline-block;padding:5px 0}
+.lib-muestra{text-align:center}
